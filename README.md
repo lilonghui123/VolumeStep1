@@ -5,6 +5,8 @@ A tiny Windows tray-less tool: intercept the media volume keys and move the volu
 
 C# / WinForms · 单文件源码 · 无第三方依赖 · 多显示器自动适配
 
+**下载即用 / Download**: [Releases](https://github.com/lilonghui123/VolumeStep1/releases/latest)（VolumeStep1.exe + watchdog.vbs，免编译）/ prebuilt binaries, no build needed
+
 ---
 
 ## 中文
